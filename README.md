@@ -18,7 +18,7 @@ claude plugin validate dist/herdr-worker
 Установка из общего marketplace:
 
 ```bash
-claude plugin marketplace add iiiokojiadbi/claude-plugins
+claude plugin marketplace add iiiokojiadbi/agent-plugins
 claude plugin install herdr-orchestrator@iiiokojiadbi --scope user
 claude plugin install herdr-worker@iiiokojiadbi --scope user
 ```
